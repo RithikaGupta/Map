@@ -1,0 +1,24 @@
+<html>
+<body>
+ <p id="a"></p>
+    <p id="b"></p>
+<button onclick="m()">map</button>
+    <button onclick="u()">up</button>
+    <button onclick="d()">down</button>
+     <script>
+        let x = [2, 4, 1];
+        let y = [];
+document.getElementById("a").innerHTML = x;
+ function m() {
+            y = x.map(n => n * 2);
+            document.getElementById("b").innerHTML = y;
+        }
+function u() {
+            document.getElementById("b").innerHTML = y.sort((a, b) => a - b);
+        }
+function d() {
+            document.getElementById("b").innerHTML = y.sort((a, b) => b - a);
+        }
+    </script>
+</body>
+</html>
